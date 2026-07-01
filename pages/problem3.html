@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proplem_2 </title>
+           <link rel="stylesheet" href="../css/styles.css">
+
+</head>
+<body>
+    <div class="container">
+        <h1>Proplem 3</h1>
+<h2> Password validation
+If password equal confirm password
+Password is validation else no valid </h2>
+<h4 style="color: red;">note: valid password is: 23456</h4>
+<a href="../index.html" class="btn">Home</a>
+</div>
+<script>
+  
+function checkPassword (){
+var confirmedPass = "23456";
+var yourPassword = prompt("please enter your password");
+ 
+if (yourPassword === ""){
+     alert(" Please enter your password");
+ }else {
+    if(yourPassword === confirmedPass){
+    alert(" Valid Password");
+}else{
+    alert("Sorry your Password not Valid");
+}
+ }
+
+
+}
+checkPassword();
+
+
+</script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proplem_2 </title>
+           <link rel="stylesheet" href="../css/styles.css">
+
+</head>
+<body>
+    <div class="container">
+        <h1>Proplem 6</h1>
+<h2>  Verifying academic grade less than 50 F
+  Greater 60 it's D 70 C 80 B greater than it A
+</h2>
+<a href="../index.html" class="btn">Home</a>
+</div>
+<script>
+  
+function checkGrade  (){
+var sudentGrade = +prompt("Plese enter your Grade");
+
+if (sudentGrade >= 0 && sudentGrade <= 100){
+
+        if (sudentGrade >= 80 ){
+     console.log("Congratulations ... it's A :)");
+
+}else if (sudentGrade >= 70){
+        console.log("it's B :");
+}else if (sudentGrade >= 60){
+console.log(" it's C :)");
+}else if (sudentGrade >= 50){
+console.log(" it's D :)");
+} else {
+     console.log("Sorry F :(");
+}
+} else {
+    console.log("Invalid Grade");
+}
+
+}
+checkGrade();
+
+
+</script>
+</body>
+</html>
